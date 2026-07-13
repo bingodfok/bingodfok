@@ -51,4 +51,3 @@ A Windows desktop application for installing, switching, and uninstalling local 
 - Improving reliable installation and version-switching workflows in Dev Helper.
 - Building focused developer tools that solve concrete local problems.
 - Shipping Windows software with repeatable verification and release processes.
-
